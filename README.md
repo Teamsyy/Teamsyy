@@ -1,12 +1,3 @@
-```
-████████╗ █████╗ ███████╗██████╗  ██████╗ ██╗
-╚══██╔══╝██╔══██╗██╔════╝██╔══██╗██╔═══██╗██║
-   ██║   ███████║███████╗██████╔╝██║   ██║██║
-   ██║   ██╔══██║╚════██║██╔═══╝ ██║   ██║██║
-   ██║   ██║  ██║███████║██║     ╚██████╔╝███████╗
-   ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝      ╚═════╝ ╚══════╝
-```
-
 > *Final-year IT student at KMUTT. I build systems from the ground up —*  
 > *API design, real-time features, containerized deployment, and automated testing.*
 
@@ -41,14 +32,7 @@ tools/        → JWT, WebSockets, REST APIs, Git
 ### 🎨 AiMi — Digital Memory & Canvas App
 > Capstone project · 3-person team · 6 months
 
-A collaborative digital canvas where users create, share, and annotate memories in real-time.
-
-- Drag-and-drop canvas editor with 6 element types — text, images, shapes, stickers, events, lines
-- Real-time collaboration via **WebSockets** — 10 concurrent users per board
-- AI-powered mood analysis via **Gemini API** with multi-turn conversation
-- QR code photo-sharing — time-limited upload sessions with live thumbnail polling
-- Deployed with **Docker Compose** (Nginx + SSL, MongoDB, MinIO) + GitHub Actions CI/CD
-- **Playwright** E2E test suite — 17 specs, 100+ test cases, ~85% coverage
+Real-time collaborative canvas with AI mood analysis, WebSocket sync, QR photo sharing, and ~85% E2E test coverage.
 
 `Go` `Fiber` `Vue 3` `TypeScript` `MongoDB` `WebSocket` `Docker` `Playwright`
 
@@ -57,12 +41,7 @@ A collaborative digital canvas where users create, share, and annotate memories 
 ### 📋 Kradan Kanban — Task Board
 > Course project · 3-person team · 5 months
 
-A full-stack Kanban board with real collaboration features and production-ready architecture.
-
-- Vue 3 frontend with drag-and-drop boards, task modals, and collaborator management
-- Spring Boot REST API — board/todo CRUD, status management, dual MySQL datasources
-- JWT authentication + Spring Security role-based access
-- Containerized with **Docker Compose** · Cypress tests — 66/68 passing
+Full-stack Kanban board with JWT auth, Spring Security role-based access, and Docker deployment.
 
 `Spring Boot` `Vue 3` `MySQL` `Spring Security` `Docker` `Cypress`
 
