@@ -1,4 +1,4 @@
-> *Final-year IT student at KMUTT. I build systems from the ground up —*  
+> *Graduate IT student at KMUTT. I build systems from the ground up —*  
 > *API design, real-time features, containerized deployment, and automated testing.*
 
 ---
